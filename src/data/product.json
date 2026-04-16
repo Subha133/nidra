@@ -1,0 +1,80 @@
+{
+  "product_name": "Nidra",
+  "brand": "Ayurnnath",
+  "type": "Pure Herbal Nutraceutical",
+  "description": "Supports stress management and healthy sleep. Not a sleeping pill or medicine.",
+  "tagline": "Stress Relief + Sleep Support",
+  "images": {
+    "product_image": "https://res.cloudinary.com/dqxrvtyii/image/upload/v1776332651/IMG-20260409-WA0048.jpg_sz8swd.jpg",
+    "product_benefit": "https://res.cloudinary.com/dqxrvtyii/image/upload/v1776332652/IMG-20260410-WA0008.jpg_oxotnk.jpg",
+    "product_ingredients": "https://res.cloudinary.com/dqxrvtyii/image/upload/v1776332651/IMG-20260409-WA0010.jpg_finsnb.jpg",
+    "why_choose_our_product": "https://res.cloudinary.com/dqxrvtyii/image/upload/v1776332651/IMG-20260410-WA0013.jpg_z0tzub.jpg"
+  },
+  "ingredients": [
+    { "name": "Ashwagandha Extract", "icon": "🌿", "benefit": "Reduces stress & anxiety" },
+    { "name": "Brahmi Extract", "icon": "🧠", "benefit": "Boosts mental clarity" },
+    { "name": "Tagara Extract", "icon": "🌙", "benefit": "Promotes restful sleep" },
+    { "name": "Shankhapushpi Extract", "icon": "🌸", "benefit": "Calms the nervous system" },
+    { "name": "Excipients", "icon": "💊", "benefit": "Safe herbal base" }
+  ],
+  "dosage": {
+    "recommended": "1-2 tablets daily",
+    "timing": "30 minutes before bedtime",
+    "intake_with": ["Water", "Milk"],
+    "steps": [
+      { "step": 1, "title": "Take 1–2 Tablets", "icon": "💊", "description": "Take the recommended dosage" },
+      { "step": 2, "title": "30 Min Before Bed", "icon": "🕐", "description": "Take 30 minutes before sleeping" },
+      { "step": 3, "title": "With Water or Milk", "icon": "🥛", "description": "Swallow with water or warm milk" }
+    ]
+  },
+  "indications": [
+    { "title": "Stress Relief", "icon": "😌", "description": "Removes mental stress naturally" },
+    { "title": "Controls Overthinking", "icon": "🧘", "description": "Helps control racing thoughts" },
+    { "title": "Better Sleep", "icon": "😴", "description": "Promotes deep, restful sleep" },
+    { "title": "Inner Calmness", "icon": "✨", "description": "Calms inner agitation & restlessness" },
+    { "title": "Reduces Fatigue", "icon": "⚡", "description": "Reduces mental fatigue and brain fog" },
+    { "title": "Prevents Burnout", "icon": "🛡️", "description": "Helps prevent mental burnout" }
+  ],
+  "warnings": [
+    "Do not exceed dosage without consulting advisor/dietician/physician",
+    "Keep away from children",
+    "Store in a cool and dry place",
+    "Capsule shell color may vary",
+    "Maintain proper nutrition"
+  ],
+  "packaging": {
+    "quantity": "30 veg tablets"
+  },
+  "manufacturer": {
+    "name": "BIOJI",
+    "address": "North 24 Parganas, West Bengal - 743126"
+  },
+  "marketer": {
+    "name": "Success Eagle Global Marketing Pvt. Ltd.",
+    "address": "Ranaghat, West Bengal - 741201"
+  },
+  "contact_details": {
+    "website": "ayurnnath.com",
+    "email": "ayurnnath.23@gmail.com",
+    "phone": "+917547996250",
+    "whatsapp": "917547996250"
+  },
+  "license": {
+    "manufacturing_license": "Ayur 543-Kr",
+    "license_number": "2282612800019"
+  },
+  "batch_details": {
+    "batch_number": "B/SEGM/NID",
+    "manufacturing_date": "March 2025",
+    "expiry_date": "February 2027"
+  },
+  "pricing": {
+    "mrp_inr": 1299
+  },
+  "certifications": [
+    { "name": "GMP Certified", "type": "Good Manufacturing Practice", "icon": "🏭" },
+    { "name": "ISO Certified", "type": "Quality Management System", "icon": "✅" },
+    { "name": "Ayurvedic License", "type": "Ayur 543-Kr", "icon": "🌿" },
+    { "name": "FSSAI", "type": "License: 2282612800019", "icon": "🔒" }
+  ]
+}
