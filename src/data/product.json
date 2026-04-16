@@ -6,6 +6,7 @@
   "tagline": "Stress Relief + Sleep Support",
   "images": {
     "product_image": "https://res.cloudinary.com/dqxrvtyii/image/upload/v1776332651/IMG-20260409-WA0048.jpg_sz8swd.jpg",
+    "product_image_2": "https://res.cloudinary.com/dqxrvtyii/image/upload/v1776344175/1000377323.jpg_nkhsvh.jpg",
     "product_benefit": "https://res.cloudinary.com/dqxrvtyii/image/upload/v1776332652/IMG-20260410-WA0008.jpg_oxotnk.jpg",
     "product_ingredients": "https://res.cloudinary.com/dqxrvtyii/image/upload/v1776332651/IMG-20260409-WA0010.jpg_finsnb.jpg",
     "why_choose_our_product": "https://res.cloudinary.com/dqxrvtyii/image/upload/v1776332651/IMG-20260410-WA0013.jpg_z0tzub.jpg"
@@ -69,7 +70,8 @@
     "expiry_date": "February 2027"
   },
   "pricing": {
-    "mrp_inr": 1299
+    "mrp_inr": 1299,
+    "offer_inr": 900
   },
   "certifications": [
     { "name": "GMP Certified", "type": "Good Manufacturing Practice", "icon": "🏭" },

@@ -23,7 +23,10 @@ export function CTASection() {
             Experience the ancient wisdom of Ayurveda with {productData.product_name}
           </p>
           <p className="text-2xl font-bold text-primary-foreground mb-8">
-            Only ₹{productData.pricing.mrp_inr}
+            Offer Rate: Rs.{productData.pricing.offer_inr}/-{" "}
+            <span className="text-primary-foreground/70 line-through text-xl md:text-2xl">
+              MRP Rs.{productData.pricing.mrp_inr}/-
+            </span>
           </p>
           <Button variant="hero" size="xl" asChild>
             <a href={getWhatsAppOrderUrl()} target="_blank" rel="noopener noreferrer">

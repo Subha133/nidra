@@ -6,7 +6,8 @@ const PHONE_NUMBER = productData.contact_details.phone;
 export function getWhatsAppOrderUrl() {
   const message = `Hello, I want to order ${productData.product_name} (${productData.brand}).
 
-Price: ₹${productData.pricing.mrp_inr}
+MRP: ₹${productData.pricing.mrp_inr}/-
+Offer Rate: ₹${productData.pricing.offer_inr}/-
 Quantity: 1
 
 Name:

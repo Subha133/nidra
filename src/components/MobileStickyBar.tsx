@@ -6,7 +6,7 @@ export function MobileStickyBar() {
     <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden glass-card border-t border-border/50 px-4 py-3 flex items-center justify-between">
       <div>
         <p className="font-bold text-foreground text-sm">{productData.product_name}</p>
-        <p className="text-primary font-extrabold">₹{productData.pricing.mrp_inr}</p>
+        <p className="text-primary font-extrabold">Rs.{productData.pricing.offer_inr}/-</p>
       </div>
       <Button variant="hero" size="lg" asChild>
         <a href={getWhatsAppOrderUrl()} target="_blank" rel="noopener noreferrer">

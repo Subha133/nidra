@@ -1,8 +1,20 @@
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { productData, getWhatsAppOrderUrl, getWhatsAppChatUrl } from "@/lib/product";
 
 export function HeroSection() {
+  const carouselImages = [productData.images.product_image, productData.images.product_image_2];
+  const [activeImageIndex, setActiveImageIndex] = useState(0);
+
+  useEffect(() => {
+    const intervalId = setInterval(() => {
+      setActiveImageIndex((prev) => (prev + 1) % carouselImages.length);
+    }, 3000);
+
+    return () => clearInterval(intervalId);
+  }, [carouselImages.length]);
+
   return (
     <section className="gradient-hero min-h-[90vh] flex items-center pt-20 pb-12 px-4 relative overflow-hidden">
       {/* Decorative blurs */}
@@ -32,11 +44,12 @@ export function HeroSection() {
 
           <div className="flex items-baseline gap-3 justify-center md:justify-start mb-8">
             <span className="text-4xl font-extrabold text-primary-foreground">
-              ₹{productData.pricing.mrp_inr}
+              Rs.{productData.pricing.offer_inr}/-
             </span>
-            <span className="text-primary-foreground/60 text-sm">
-              / {productData.packaging.quantity}
+            <span className="text-primary-foreground/70 text-base md:text-lg line-through">
+              MRP Rs.{productData.pricing.mrp_inr}/-
             </span>
+            <span className="text-primary-foreground/60 text-sm">{productData.packaging.quantity}</span>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
@@ -62,12 +75,29 @@ export function HeroSection() {
         >
           <div className="relative">
             <div className="absolute inset-0 rounded-3xl bg-primary-foreground/10 blur-2xl scale-90" />
-            <img
-              src={productData.images.product_image}
-              alt={`${productData.product_name} by ${productData.brand}`}
+            <motion.img
+              key={carouselImages[activeImageIndex]}
+              src={carouselImages[activeImageIndex]}
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.45 }}
+              alt={`${productData.product_name} by ${productData.brand} - image ${activeImageIndex + 1}`}
               className="relative w-72 md:w-96 rounded-3xl shadow-float"
               loading="eager"
             />
+            <div className="mt-4 flex items-center justify-center gap-2">
+              {carouselImages.map((image, index) => (
+                <button
+                  key={image}
+                  type="button"
+                  onClick={() => setActiveImageIndex(index)}
+                  aria-label={`Show product image ${index + 1}`}
+                  className={`h-2.5 w-2.5 rounded-full transition ${
+                    index === activeImageIndex ? "bg-primary-foreground" : "bg-primary-foreground/40 hover:bg-primary-foreground/70"
+                  }`}
+                />
+              ))}
+            </div>
           </div>
         </motion.div>
       </div>
