@@ -3,15 +3,14 @@ import { productData } from "@/lib/product";
 
 export function ProductInfoSection() {
   const info = [
-    { label: "Manufacturer", value: productData.manufacturer.name },
-    { label: "Manufacturer Address", value: productData.manufacturer.address },
-    { label: "Marketed By", value: productData.marketer.name },
-    { label: "Marketer Address", value: productData.marketer.address },
-    { label: "Manufacturing License", value: productData.license.manufacturing_license },
-    { label: "FSSAI License", value: productData.license.license_number },
+    {
+      label: "Manufactured in & Marketed By",
+      value:
+        "SUCCESS EAGLE GLOBAL MARKETING PVT. LTD.\n\nRanaghat, West Bengal - 741201\n\nLicense: 22826128000019",
+    },
     { label: "Batch Number", value: productData.batch_details.batch_number },
-    { label: "Mfg. Date", value: productData.batch_details.manufacturing_date },
-    { label: "Expiry Date", value: productData.batch_details.expiry_date },
+    // { label: "Mfg. Date", value: productData.batch_details.manufacturing_date },
+    // { label: "Expiry Date", value: productData.batch_details.expiry_date },
     { label: "Package", value: productData.packaging.quantity },
   ];
 
@@ -41,7 +40,7 @@ export function ProductInfoSection() {
                 <span className="font-semibold text-foreground text-sm sm:w-48 shrink-0 mb-1 sm:mb-0">
                   {item.label}
                 </span>
-                <span className="text-muted-foreground text-sm">{item.value}</span>
+                <span className="text-muted-foreground text-sm whitespace-pre-line">{item.value}</span>
               </div>
             ))}
           </div>
